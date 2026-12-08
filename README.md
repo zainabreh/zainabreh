@@ -1,63 +1,57 @@
- <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=zainabreh/zainabreh" /> 
+👋 Hey, I'm **Zainab Rehman**
 
- <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Zainab+Rehman!;" />
-</h1> 
+🌐 Full-Stack Web Developer (MERN Stack & WordPress) | 🚀 Building Scalable, User-Focused AI Web Applications
 
-<h3 align="center">A passionate MERN Stack developer</h3>
+### 🚀 About Me
 
-<br/>
+I am a dedicated Full-Stack Web Developer with hands-on experience designing and building scalable web applications using the MERN stack and WordPress. My journey in software development is driven by a passion for crafting clean, responsive interfaces backed by secure, high-performance APIs, authentication systems, and automated workflows.
 
-<div align="center">
- 
- 🌱 I’m currently learning **Nextjs**
+### 💼 Experience
 
-💬 Ask me about **HTML5, React, CSS3, Javascript,Bootstrap,Express,Nodejs,Git,GitHub,postman,MongoDb,redux toolkit**
+**Full Stack Developer (Onsite – Internship) — Shaikh Saleem Group of Companies** *(July 2025 – September 2025 | Islamabad, Pakistan)*
+- Debugged and enhanced the main booking form on a live Travel Agency web application, implementing full email integration and custom client-requested features.
+- Built and customized a production WordPress website for a client, handling form troubleshooting, email automation, and tailored UI/functional updates.
+- Collaborated closely with senior developers to deliver client-driven requirements on schedule.
 
- </div>
- 
-<div align="center"> 
-  <a href="mailto:zainab.rd.93@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/zainabrehmandurrani/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://github.com/zainabreh" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
-  </a>
-</div>
+**Web Developer (Remote – Intern) — Web3gle** *(July 2024 – August 2024 | Pakistan)*
+- Developed a Customer Feedback System using React, Redux Toolkit, Formik, and Yup for structured state management and form validation.
+- Built a responsive Task Management App featuring drag-and-drop task handling, task creation/deletion, and local storage persistence.
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=react,bootstrap,javascript,html,css,vscode,github,git,nodejs,express,mongodb,redux,tailwindcss,postman,nodemailer" /><br/>
-</div>
+### 💞 My Expertise
 
-<br/>
-<hr/>
+I specialize in end-to-end web development—from building interactive front-end interfaces with **React.js**, **Next.js**, and **Redux Toolkit** to architecting secure **Node.js**, **Express.js**, and **MongoDB** backends.
 
+Additionally, I have hands-on experience implementing **Role-Based Access Control (RBAC)**, payment gateways (**Stripe**), cloud media storage (**Cloudinary**), scheduled email automation (**Nodemailer + Cron**), and custom **WordPress** solutions, as demonstrated in projects like my **Job Finding Platform** and **Full-Stack E-Commerce Application**.
 
- <h2 align="center">⚡ Stats ⚡</h2>
-<br>
+### 💡 Problem-Solving
 
-<div align=center>
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=zainabreh&show_icons=true&locale=en&layout=compact&langs_count=8&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="zainabreh" />
+I enjoy tackling complex engineering challenges—whether it is debugging production booking workflows, structuring clean RESTful APIs, or optimizing application state and database queries. I approach every project with a solution-oriented mindset and strong attention to reliability and user experience.
 
-<img width=390 align="center" src="https://github-readme-stats.vercel.app/api?username=zainabreh&show_icons=true&locale=en&count_private=true&theme=react&rank_icon=github&border_radius=10" alt="zainabreh" />
+### 🧰 Tech Stack
 
-<img width=390 align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zainabreh&count_private=true&theme=react&border_radius=10&" alt="zainabreh" />
-</div>
+- **Front-End:** React.js, Next.js, Redux Toolkit, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap, Material-UI (MUI),Shadcn
+- **Back-End & Database:** Node.js, Express.js, MongoDB, Mongoose, Supabase, MySQL, RESTful APIs, Authentication & RBAC, Nodemailer, Cron
+- **Cloud, CMS & Integrations:** AWS (IAM, S3, EC2), WordPress, Stripe, Cloudinary
+- **Tools & Platforms:** Git, GitHub, Postman, VS Code, Visual Studio
 
-<br/><br/>
+### 🌐 Open Source & Featured Work
 
+I actively build and share full-stack and front-end projects on GitHub—including a **Job Finding App** with automated niche job alerts and multi-role management, an **E-Commerce Platform** with Stripe checkout and RBAC, and a **Customer Feedback System**. Feel free to explore my repositories and collaborate on open-source web projects.
 
+### 📚 Lifelong Learning
 
+In the fast-evolving web ecosystem, continuous learning is central to my workflow. I am actively deepening my expertise in **Next.js**, **AWS cloud infrastructure**, and **DevOps** practices to build faster, more resilient end-to-end applications.
 
+### 🤝 Let's Connect
 
+I'm always eager to connect with fellow developers, recruiters, and tech enthusiasts—whether it's for full-stack roles, freelance collaborations, or interesting web projects. Shoot me a message anytime!
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Shoot+me+a+message+on+linkedin!;+I'm+always+down+to+collaborate+:);+Thanks+for+visiting!"; />
-</h1>
+### 📬 Contact Me
+
+📧 **Email:** [zainab.rd.93@gmail.com](mailto:zainab.rd.93@gmail.com)
+
+💼 **LinkedIn:** [linkedin.com/in/zainabrehmandurrani](https://www.linkedin.com/in/zainabrehmandurrani/)
+
+🌐 **Upwork:** [upwork.com/freelancers/zainabrehman](https://www.upwork.com/freelancers/~011c04fe060231af6e)
+
+💻 **GitHub:** [github.com/zainabreh](https://github.com/zainabreh)
